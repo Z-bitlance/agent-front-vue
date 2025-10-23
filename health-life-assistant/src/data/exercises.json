@@ -1,0 +1,78 @@
+[
+  {
+    "id": "running",
+    "name": "跑步",
+    "type": "cardio",
+    "category": "有氧运动",
+    "caloriesPerHour": 600,
+    "intensity": "medium",
+    "description": "户外或跑步机跑步"
+  },
+  {
+    "id": "cycling",
+    "name": "骑自行车",
+    "type": "cardio",
+    "category": "有氧运动",
+    "caloriesPerHour": 500,
+    "intensity": "medium",
+    "description": "户外骑行或健身房单车"
+  },
+  {
+    "id": "swimming",
+    "name": "游泳",
+    "type": "cardio",
+    "category": "有氧运动",
+    "caloriesPerHour": 400,
+    "intensity": "medium",
+    "description": "自由泳、蛙泳等"
+  },
+  {
+    "id": "yoga",
+    "name": "瑜伽",
+    "type": "flexibility",
+    "category": "柔韧性训练",
+    "caloriesPerHour": 200,
+    "intensity": "low",
+    "description": "哈他瑜伽、阿斯汤加等"
+  },
+  {
+    "id": "weightlifting",
+    "name": "举重",
+    "type": "strength",
+    "category": "力量训练",
+    "caloriesPerHour": 300,
+    "intensity": "high",
+    "description": "杠铃、哑铃等器械训练"
+  },
+  {
+    "id": "pushups",
+    "name": "俯卧撑",
+    "type": "strength",
+    "category": "力量训练",
+    "caloriesPerHour": 400,
+    "intensity": "medium",
+    "description": "徒手力量训练"
+  },
+  {
+    "id": "walking",
+    "name": "快走",
+    "type": "cardio",
+    "category": "有氧运动",
+    "caloriesPerHour": 300,
+    "intensity": "low",
+    "description": "户外快步走"
+  },
+  {
+    "id": "hiit",
+    "name": "HIIT训练",
+    "type": "cardio",
+    "category": "高强度间歇训练",
+    "caloriesPerHour": 700,
+    "intensity": "high",
+    "description": "高强度间歇训练"
+  }
+]
+
+
+
+

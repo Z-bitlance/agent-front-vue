@@ -1,0 +1,55 @@
+{
+  "name": "健康生活助手",
+  "short_name": "健康助手",
+  "description": "专业的健康管理应用，记录饮食、运动和健康数据",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#409eff",
+  "orientation": "portrait-primary",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "添加饮食",
+      "short_name": "饮食",
+      "description": "快速记录饮食",
+      "url": "/#/diet",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "开始运动",
+      "short_name": "运动",
+      "description": "记录运动数据",
+      "url": "/#/exercise",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "健康数据",
+      "short_name": "健康",
+      "description": "查看健康指标",
+      "url": "/#/health",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI助手",
+      "short_name": "AI",
+      "description": "智能健康分析",
+      "url": "/#/ai",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}
